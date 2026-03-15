@@ -1,0 +1,7 @@
+
+Ques:
+
+Local zones -  are they part of AZ?
+Network is managed by AWS servers. ??MEANS
+graph db why using?
+

@@ -1,0 +1,34 @@
+AWS REGIONS:
+    Availablity zones.
+
+wavelength zones:
+    App deplyed directly on the mobile internert pviders's datacemters, where the latency is ultra low.
+
+Edge locations:
+    not for storage but fir chaching the static content and network is managed by AWS servers.
+
+Outpost:
+    where the infra is provided to the facility itself and the network doesnt go outside the comp while using the AWS services.
+
+
+
+AWS Accounts
+    Regions
+        AZs
+
+AWS SERVICES operates at different level.
+
+eg: IAM --> Account level
+    S3 -- > Region lvl
+    EC2 --> AZ level
+
+    
+Overview of AWS services:
+
+Three tier architecture:
+    1 serv for frontend
+    1 serv for backend
+    1 serv for DB
+
+
+
